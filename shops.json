@@ -1,4 +1,18 @@
 {
   "version": 1,
-  "shops": []
+  "shops": [
+    {
+      "shopUrl": "https://yansiro.booth.pm/",
+      "shopName": "yansiro",
+      "thumbnailUrl": "",
+      "firstRegisteredAt": "2026-12-29T02:45:20.993Z",
+      "lastRegisteredAt": "2026-12-29T02:45:20.993Z",
+      "registeredBy": [
+        {
+          "name": "きりかぶ",
+          "at": "2026-12-29T02:45:20.993Z"
+        }
+      ]
+    }
+  ]
 }
