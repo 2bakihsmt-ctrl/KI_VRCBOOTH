@@ -42,6 +42,20 @@
           "at": "2026-12-29T08:55:09.960Z"
         }
       ]
+    },
+    {
+      "shopUrl": "https://ponderogen.booth.pm/",
+      "shopName": "ponderogen",
+      "thumbnailUrl": "",
+      "firstRegisteredAt": "2026-12-29T08:55:19.089Z",
+      "lastRegisteredAt": "2026-12-29T08:55:19.089Z",
+      "registeredBy": [
+        {
+          "name": "きりかぶ",
+          "id": "usr_4fc7525d-2239-4eef-a0ce-fe0aeb2108e1",
+          "at": "2026-12-29T08:55:19.089Z"
+        }
+      ]
     }
   ]
 }
