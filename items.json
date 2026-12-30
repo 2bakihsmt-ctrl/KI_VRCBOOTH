@@ -12,6 +12,18 @@
         "sum": 0,
         "count": 0
       }
+    },
+    {
+      "itemId": "8502426",
+      "shopUrl": "https://chocolaterice.booth.pm/",
+      "purchase": {
+        "sum": 5,
+        "count": 1
+      },
+      "gift": {
+        "sum": 0,
+        "count": 0
+      }
     }
   ]
 }
