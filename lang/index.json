@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "filePattern": "{locale}.json",
+  "languages": [
+    {"locale":"ja","code":"JP","name":"日本語"},
+    {"locale":"en","code":"EN","name":"English"},
+    {"locale":"ko","code":"KR","name":"한국어"},
+    {"locale":"yue","code":"HK","name":"廣東話"},
+    {"locale":"zh-CN","code":"CN","name":"中文"}
+  ]
+}

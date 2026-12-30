@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "locale": "en",
+  "messages": {
+    "お知らせ":"Notices",
+    "お知らせはありません。":"No notices.",
+    "言語":"Language",
+    "新着":"Recent",
+    "人気":"Popular",
+    "表示モード":"Display mode",
+    "絞り込み":"Filter",
+    "目立たせる":"Highlight",
+    "Google・BOOTH の検索と一覧を絞り込む":"Filter Google and BOOTH results and lists",
+    "読み込み中…":"Loading…",
+    "アップデートがあります":"An update is available",
+    "登録済み":"Registered",
+    "保存済み":"Cached",
+    "ショップ":"shops",
+    "登録者":"Registrants"
+  }
+}
