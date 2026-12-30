@@ -56,6 +56,19 @@
           }
         }
       }
+    },
+    {
+      "itemId": "8804220",
+      "shopUrl": "",
+      "purchase": {
+        "sum": 0,
+        "count": 0
+      },
+      "gift": {
+        "sum": 5,
+        "count": 1
+      },
+      "variations": {}
     }
   ]
 }
