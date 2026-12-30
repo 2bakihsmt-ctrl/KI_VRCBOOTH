@@ -126,6 +126,21 @@
           "at": "2026-12-30T07:32:39.092Z"
         }
       ]
+    },
+    {
+      "shopUrl": "https://kirikabu-suto.booth.pm/",
+      "shopName": "kirikabu-suto",
+      "thumbnailUrl": "",
+      "firstRegisteredAt": "2026-12-30T12:41:48.078Z",
+      "lastRegisteredAt": "2026-12-30T12:41:48.078Z",
+      "registeredBy": [
+        {
+          "name": "きりかぶ",
+          "id": "usr_4fc7525d-2239-4eef-a0ce-fe0aeb2108e1",
+          "at": "2026-12-30T12:41:48.078Z",
+          "anonymous": true
+        }
+      ]
     }
   ]
 }
