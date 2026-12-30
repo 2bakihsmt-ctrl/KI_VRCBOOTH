@@ -98,6 +98,20 @@
           "at": "2026-12-30T07:13:23.226Z"
         }
       ]
+    },
+    {
+      "shopUrl": "https://mitokumo.booth.pm/",
+      "shopName": "mitokumo",
+      "thumbnailUrl": "",
+      "firstRegisteredAt": "2026-12-30T07:15:09.172Z",
+      "lastRegisteredAt": "2026-12-30T07:15:09.172Z",
+      "registeredBy": [
+        {
+          "name": "きりかぶ",
+          "id": "usr_4fc7525d-2239-4eef-a0ce-fe0aeb2108e1",
+          "at": "2026-12-30T07:15:09.172Z"
+        }
+      ]
     }
   ]
 }
