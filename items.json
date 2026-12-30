@@ -1,110 +1,69 @@
 {
-  "version": 1,
-  "items": [
-    {
-      "itemId": "7993523",
-      "shopUrl": "",
-      "purchase": {
-        "sum": 6,
-        "count": 2
-      },
-      "gift": {
-        "sum": 0,
-        "count": 0
-      },
-      "variations": {
-        "14058050": {
-          "purchase": {
-            "sum": 5,
-            "count": 1
-          }
-        }
+  "version": 2,
+  "items": {
+    "4340548": {
+      "p": [
+        5,
+        1
+      ],
+      "v": {
+        "7274680": [
+          5,
+          1
+        ]
       }
     },
-    {
-      "itemId": "8502426",
-      "shopUrl": "https://chocolaterice.booth.pm/",
-      "purchase": {
-        "sum": 5,
-        "count": 1
-      },
-      "gift": {
-        "sum": 0,
-        "count": 0
+    "6813995": {
+      "p": [
+        5,
+        1
+      ],
+      "g": [
+        5,
+        1
+      ],
+      "v": {
+        "12096847": [
+          5,
+          1
+        ]
       }
     },
-    {
-      "itemId": "6813995",
-      "shopUrl": "",
-      "purchase": {
-        "sum": 5,
-        "count": 1
-      },
-      "gift": {
-        "sum": 5,
-        "count": 1
-      },
-      "variations": {
-        "12096847": {
-          "purchase": {
-            "sum": 5,
-            "count": 1
-          }
-        }
+    "7993523": {
+      "p": [
+        6,
+        2
+      ],
+      "v": {
+        "14058050": [
+          5,
+          1
+        ]
       }
     },
-    {
-      "itemId": "8637749",
-      "shopUrl": "https://mitokumo.booth.pm/",
-      "purchase": {
-        "sum": 5,
-        "count": 1
-      },
-      "gift": {
-        "sum": 0,
-        "count": 0
-      },
-      "variations": {
-        "14419867": {
-          "purchase": {
-            "sum": 5,
-            "count": 1
-          }
-        }
+    "8502426": {
+      "p": [
+        5,
+        1
+      ]
+    },
+    "8637749": {
+      "p": [
+        5,
+        1
+      ],
+      "v": {
+        "14419867": [
+          5,
+          1
+        ]
       }
     },
-    {
-      "itemId": "8804220",
-      "shopUrl": "",
-      "purchase": {
-        "sum": 0,
-        "count": 0
-      },
-      "gift": {
-        "sum": 5,
-        "count": 1
-      },
-      "variations": {}
-    },
-    {
-      "itemId": "4340548",
-      "shopUrl": "https://mukumi.booth.pm/",
-      "purchase": {
-        "sum": 5,
-        "count": 1
-      },
-      "gift": {
-        "sum": 0,
-        "count": 0
-      },
-      "variations": {
-        "7274680": {
-          "purchase": {
-            "sum": 5,
-            "count": 1
-          }
-        }
-      }
+    "8804220": {
+      "g": [
+        5,
+        1
+      ]
     }
-  ]
+  }
 }
