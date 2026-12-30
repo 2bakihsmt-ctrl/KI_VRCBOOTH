@@ -85,6 +85,26 @@
         "count": 1
       },
       "variations": {}
+    },
+    {
+      "itemId": "4340548",
+      "shopUrl": "https://mukumi.booth.pm/",
+      "purchase": {
+        "sum": 5,
+        "count": 1
+      },
+      "gift": {
+        "sum": 0,
+        "count": 0
+      },
+      "variations": {
+        "7274680": {
+          "purchase": {
+            "sum": 5,
+            "count": 1
+          }
+        }
+      }
     }
   ]
 }
