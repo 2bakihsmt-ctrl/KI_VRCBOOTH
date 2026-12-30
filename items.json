@@ -29,12 +29,20 @@
       "itemId": "6813995",
       "shopUrl": "",
       "purchase": {
-        "sum": 5,
+        "sum": 4,
         "count": 1
       },
       "gift": {
         "sum": 5,
         "count": 1
+      },
+      "variations": {
+        "12096847": {
+          "purchase": {
+            "sum": 4,
+            "count": 1
+          }
+        }
       }
     },
     {
