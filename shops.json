@@ -84,6 +84,20 @@
           "at": "2026-12-30T05:15:49.815Z"
         }
       ]
+    },
+    {
+      "shopUrl": "https://escapefroma.booth.pm/",
+      "shopName": "escapefroma",
+      "thumbnailUrl": "",
+      "firstRegisteredAt": "2026-12-30T07:13:23.226Z",
+      "lastRegisteredAt": "2026-12-30T07:13:23.226Z",
+      "registeredBy": [
+        {
+          "name": "きりかぶ",
+          "id": "usr_4fc7525d-2239-4eef-a0ce-fe0aeb2108e1",
+          "at": "2026-12-30T07:13:23.226Z"
+        }
+      ]
     }
   ]
 }
