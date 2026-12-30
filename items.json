@@ -5,12 +5,20 @@
       "itemId": "7993523",
       "shopUrl": "",
       "purchase": {
-        "sum": 1,
-        "count": 1
+        "sum": 6,
+        "count": 2
       },
       "gift": {
         "sum": 0,
         "count": 0
+      },
+      "variations": {
+        "14058050": {
+          "purchase": {
+            "sum": 5,
+            "count": 1
+          }
+        }
       }
     },
     {
