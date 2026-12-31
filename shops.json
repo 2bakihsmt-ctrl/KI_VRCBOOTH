@@ -393,6 +393,20 @@
           "at": "2026-12-31T09:47:51.141Z"
         }
       ]
+    },
+    {
+      "shopUrl": "https://coffin299.booth.pm/",
+      "shopName": "",
+      "thumbnailUrl": "",
+      "firstRegisteredAt": "2026-12-31T10:25:23.001Z",
+      "lastRegisteredAt": "2026-12-31T10:25:23.001Z",
+      "registeredBy": [
+        {
+          "name": "きりかぶ",
+          "id": "usr_4fc7525d-2239-4eef-a0ce-fe0aeb2108e1",
+          "at": "2026-12-31T10:25:23.001Z"
+        }
+      ]
     }
   ]
 }
