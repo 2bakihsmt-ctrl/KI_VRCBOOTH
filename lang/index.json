@@ -7,6 +7,12 @@
     {"locale":"ko","code":"KR","name":"한국어"},
     {"locale":"yue","code":"HK","name":"廣東話"},
     {"locale":"zh-CN","code":"CN","name":"中文"},
-    {"locale":"es","code":"ES","name":"Español"}
+    {"locale":"es","code":"ES","name":"Español"},
+    {"locale":"pt-BR","code":"PT","name":"Português"},
+    {"locale":"de","code":"DE","name":"Deutsch"},
+    {"locale":"fr","code":"FR","name":"Français"},
+    {"locale":"ru","code":"RU","name":"Русский"},
+    {"locale":"id","code":"ID","name":"Bahasa Indonesia"},
+    {"locale":"th","code":"TH","name":"ไทย"}
   ]
 }
