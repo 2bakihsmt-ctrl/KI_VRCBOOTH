@@ -295,6 +295,21 @@
           "at": "2026-12-31T02:48:54.438Z"
         }
       ]
+    },
+    {
+      "shopUrl": "https://dolcelce.booth.pm/",
+      "shopName": "",
+      "thumbnailUrl": "",
+      "firstRegisteredAt": "2026-12-31T04:25:42.880Z",
+      "lastRegisteredAt": "2026-12-31T04:25:42.880Z",
+      "registeredBy": [
+        {
+          "name": "どるちぇ",
+          "id": "usr_f00e715e-58e5-4f50-a216-fc56a6de620d",
+          "at": "2026-12-31T04:25:42.880Z",
+          "anonymous": true
+        }
+      ]
     }
   ]
 }
