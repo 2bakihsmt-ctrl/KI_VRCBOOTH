@@ -407,6 +407,20 @@
           "at": "2026-12-31T10:25:23.001Z"
         }
       ]
+    },
+    {
+      "shopUrl": "https://suzuryg.booth.pm/",
+      "shopName": "",
+      "thumbnailUrl": "",
+      "firstRegisteredAt": "2026-12-31T10:34:44.726Z",
+      "lastRegisteredAt": "2026-12-31T10:34:44.726Z",
+      "registeredBy": [
+        {
+          "name": "きりかぶ",
+          "id": "usr_4fc7525d-2239-4eef-a0ce-fe0aeb2108e1",
+          "at": "2026-12-31T10:34:44.726Z"
+        }
+      ]
     }
   ]
 }
