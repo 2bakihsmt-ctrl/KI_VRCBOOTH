@@ -197,6 +197,20 @@
           "at": "2026-12-31T00:41:01.599Z"
         }
       ]
+    },
+    {
+      "shopUrl": "https://paryi.booth.pm/",
+      "shopName": "",
+      "thumbnailUrl": "",
+      "firstRegisteredAt": "2026-12-31T00:41:30.157Z",
+      "lastRegisteredAt": "2026-12-31T00:41:30.157Z",
+      "registeredBy": [
+        {
+          "name": "きりかぶ",
+          "id": "usr_4fc7525d-2239-4eef-a0ce-fe0aeb2108e1",
+          "at": "2026-12-31T00:41:30.157Z"
+        }
+      ]
     }
   ]
 }
