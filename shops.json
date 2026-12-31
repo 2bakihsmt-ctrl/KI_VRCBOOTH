@@ -267,6 +267,20 @@
           "at": "2026-12-31T01:13:50.363Z"
         }
       ]
+    },
+    {
+      "shopUrl": "https://momori000.booth.pm/",
+      "shopName": "",
+      "thumbnailUrl": "",
+      "firstRegisteredAt": "2026-12-31T02:31:15.530Z",
+      "lastRegisteredAt": "2026-12-31T02:31:15.530Z",
+      "registeredBy": [
+        {
+          "name": "きりかぶ",
+          "id": "usr_4fc7525d-2239-4eef-a0ce-fe0aeb2108e1",
+          "at": "2026-12-31T02:31:15.530Z"
+        }
+      ]
     }
   ]
 }
