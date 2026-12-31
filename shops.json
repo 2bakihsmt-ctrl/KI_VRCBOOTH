@@ -323,6 +323,20 @@
           "at": "2026-12-31T04:39:29.385Z"
         }
       ]
+    },
+    {
+      "shopUrl": "https://mk22.booth.pm/",
+      "shopName": "",
+      "thumbnailUrl": "",
+      "firstRegisteredAt": "2026-12-31T04:39:55.352Z",
+      "lastRegisteredAt": "2026-12-31T04:39:55.352Z",
+      "registeredBy": [
+        {
+          "name": "きりかぶ",
+          "id": "usr_4fc7525d-2239-4eef-a0ce-fe0aeb2108e1",
+          "at": "2026-12-31T04:39:55.352Z"
+        }
+      ]
     }
   ]
 }
