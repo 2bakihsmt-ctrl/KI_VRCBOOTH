@@ -463,6 +463,20 @@
           "at": "2027-01-01T22:04:23.155Z"
         }
       ]
+    },
+    {
+      "shopUrl": "https://chakapo.booth.pm/",
+      "shopName": "",
+      "thumbnailUrl": "",
+      "firstRegisteredAt": "2027-01-01T22:23:40.134Z",
+      "lastRegisteredAt": "2027-01-01T22:23:40.134Z",
+      "registeredBy": [
+        {
+          "name": "きりかぶ",
+          "id": "usr_4fc7525d-2239-4eef-a0ce-fe0aeb2108e1",
+          "at": "2027-01-01T22:23:40.134Z"
+        }
+      ]
     }
   ]
 }
