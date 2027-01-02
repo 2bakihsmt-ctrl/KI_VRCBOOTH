@@ -617,6 +617,20 @@
           "at": "2027-01-02T05:25:29.941Z"
         }
       ]
+    },
+    {
+      "shopUrl": "https://pheonharu.booth.pm/",
+      "shopName": "",
+      "thumbnailUrl": "",
+      "firstRegisteredAt": "2027-01-02T05:26:14.622Z",
+      "lastRegisteredAt": "2027-01-02T05:26:14.622Z",
+      "registeredBy": [
+        {
+          "name": "きりかぶ",
+          "id": "usr_4fc7525d-2239-4eef-a0ce-fe0aeb2108e1",
+          "at": "2027-01-02T05:26:14.622Z"
+        }
+      ]
     }
   ]
 }
