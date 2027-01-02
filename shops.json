@@ -771,6 +771,20 @@
           "at": "2027-01-02T06:02:36.544Z"
         }
       ]
+    },
+    {
+      "shopUrl": "https://adpx.booth.pm/",
+      "shopName": "",
+      "thumbnailUrl": "",
+      "firstRegisteredAt": "2027-01-02T06:05:00.886Z",
+      "lastRegisteredAt": "2027-01-02T06:05:00.886Z",
+      "registeredBy": [
+        {
+          "name": "きりかぶ",
+          "id": "usr_4fc7525d-2239-4eef-a0ce-fe0aeb2108e1",
+          "at": "2027-01-02T06:05:00.886Z"
+        }
+      ]
     }
   ]
 }
