@@ -715,6 +715,20 @@
           "at": "2027-01-02T06:00:15.797Z"
         }
       ]
+    },
+    {
+      "shopUrl": "https://halo-by.booth.pm/",
+      "shopName": "",
+      "thumbnailUrl": "",
+      "firstRegisteredAt": "2027-01-02T06:00:39.746Z",
+      "lastRegisteredAt": "2027-01-02T06:00:39.746Z",
+      "registeredBy": [
+        {
+          "name": "きりかぶ",
+          "id": "usr_4fc7525d-2239-4eef-a0ce-fe0aeb2108e1",
+          "at": "2027-01-02T06:00:39.746Z"
+        }
+      ]
     }
   ]
 }
