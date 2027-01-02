@@ -757,6 +757,20 @@
           "at": "2027-01-02T06:01:29.114Z"
         }
       ]
+    },
+    {
+      "shopUrl": "https://logilabo.booth.pm/",
+      "shopName": "",
+      "thumbnailUrl": "",
+      "firstRegisteredAt": "2027-01-02T06:02:36.544Z",
+      "lastRegisteredAt": "2027-01-02T06:02:36.544Z",
+      "registeredBy": [
+        {
+          "name": "きりかぶ",
+          "id": "usr_4fc7525d-2239-4eef-a0ce-fe0aeb2108e1",
+          "at": "2027-01-02T06:02:36.544Z"
+        }
+      ]
     }
   ]
 }
