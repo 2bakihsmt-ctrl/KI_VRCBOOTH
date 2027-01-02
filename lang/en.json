@@ -16,6 +16,21 @@
     "登録済み":"Registered",
     "保存済み":"Cached",
     "ショップ":"shops",
-    "登録者":"Registrants"
+    "登録者":"Registrants",
+    "このショップを登録":"Register this shop",
+    "登録済みです":"Registered",
+    "未登録ショップ":"Unregistered shop",
+    "登録中…":"Registering…",
+    "VRChatプロフィールで連携してください。":"Link your account from your VRChat profile.",
+    "VRChatを開く":"Open VRChat",
+    "合言葉が無効です。VRChatプロフィールで本人確認をやり直してください。":"Your verification key is invalid. Verify again on your VRChat profile.",
+    "このアカウントは登録できません。":"This account cannot register.",
+    "登録できませんでした。時間をおいてもう一度お試しください。":"Registration failed. Please try again later.",
+    "通信できませんでした。時間をおいてもう一度お試しください。":"Could not connect. Please try again later.",
+    "VRCの名前を確認できません。自分のVRChatプロフィールを一度開いてから、もう一度押してください。":"Open your own VRChat profile once, then try again.",
+    "登録できませんでした (HTTP {code})":"Registration failed (HTTP {code})",
+    "登録が短時間に集中しています。約{n}分後にもう一度お試しください。":"Too many registrations. Please try again in about {n} minutes.",
+    "Userランク以上のアカウントの登録だけ反映されます。ランクが上がった後に、もう一度お試しください。":"Only accounts with User rank or higher can register. Please try again after reaching that rank.",
+    "現在ランク確認ができません。時間をおいてもう一度お試しください。":"Could not check your rank. Please try again later."
   }
 }
