@@ -1037,6 +1037,20 @@
           "at": "2027-01-02T08:07:43.225Z"
         }
       ]
+    },
+    {
+      "shopUrl": "https://kogane-mimela.booth.pm/",
+      "shopName": "",
+      "thumbnailUrl": "",
+      "firstRegisteredAt": "2027-01-02T08:09:28.693Z",
+      "lastRegisteredAt": "2027-01-02T08:09:28.693Z",
+      "registeredBy": [
+        {
+          "name": "きりかぶ",
+          "id": "usr_4fc7525d-2239-4eef-a0ce-fe0aeb2108e1",
+          "at": "2027-01-02T08:09:28.693Z"
+        }
+      ]
     }
   ]
 }
