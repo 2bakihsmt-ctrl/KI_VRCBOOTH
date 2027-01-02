@@ -561,6 +561,20 @@
           "at": "2027-01-02T04:02:07.556Z"
         }
       ]
+    },
+    {
+      "shopUrl": "https://halex.booth.pm/",
+      "shopName": "",
+      "thumbnailUrl": "",
+      "firstRegisteredAt": "2027-01-02T04:02:38.054Z",
+      "lastRegisteredAt": "2027-01-02T04:02:38.054Z",
+      "registeredBy": [
+        {
+          "name": "きりかぶ",
+          "id": "usr_4fc7525d-2239-4eef-a0ce-fe0aeb2108e1",
+          "at": "2027-01-02T04:02:38.054Z"
+        }
+      ]
     }
   ]
 }
