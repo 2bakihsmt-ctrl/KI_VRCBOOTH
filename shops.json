@@ -533,6 +533,20 @@
           "at": "2027-01-02T03:50:46.341Z"
         }
       ]
+    },
+    {
+      "shopUrl": "https://mu-rr.booth.pm/",
+      "shopName": "",
+      "thumbnailUrl": "",
+      "firstRegisteredAt": "2027-01-02T03:52:48.948Z",
+      "lastRegisteredAt": "2027-01-02T03:52:48.948Z",
+      "registeredBy": [
+        {
+          "name": "きりかぶ",
+          "id": "usr_4fc7525d-2239-4eef-a0ce-fe0aeb2108e1",
+          "at": "2027-01-02T03:52:48.948Z"
+        }
+      ]
     }
   ]
 }
