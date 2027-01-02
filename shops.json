@@ -841,6 +841,20 @@
           "at": "2027-01-02T06:06:00.218Z"
         }
       ]
+    },
+    {
+      "shopUrl": "https://komainu-street.booth.pm/",
+      "shopName": "",
+      "thumbnailUrl": "",
+      "firstRegisteredAt": "2027-01-02T06:06:09.650Z",
+      "lastRegisteredAt": "2027-01-02T06:06:09.650Z",
+      "registeredBy": [
+        {
+          "name": "きりかぶ",
+          "id": "usr_4fc7525d-2239-4eef-a0ce-fe0aeb2108e1",
+          "at": "2027-01-02T06:06:09.650Z"
+        }
+      ]
     }
   ]
 }
