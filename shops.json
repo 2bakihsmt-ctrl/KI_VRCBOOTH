@@ -911,6 +911,20 @@
           "at": "2027-01-02T06:27:58.287Z"
         }
       ]
+    },
+    {
+      "shopUrl": "https://amama40.booth.pm/",
+      "shopName": "",
+      "thumbnailUrl": "",
+      "firstRegisteredAt": "2027-01-02T06:45:54.458Z",
+      "lastRegisteredAt": "2027-01-02T06:45:54.458Z",
+      "registeredBy": [
+        {
+          "name": "きりかぶ",
+          "id": "usr_4fc7525d-2239-4eef-a0ce-fe0aeb2108e1",
+          "at": "2027-01-02T06:45:54.458Z"
+        }
+      ]
     }
   ]
 }
