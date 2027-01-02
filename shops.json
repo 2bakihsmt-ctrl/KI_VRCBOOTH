@@ -897,6 +897,20 @@
           "at": "2027-01-02T06:07:14.856Z"
         }
       ]
+    },
+    {
+      "shopUrl": "https://xelevia.booth.pm/",
+      "shopName": "",
+      "thumbnailUrl": "",
+      "firstRegisteredAt": "2027-01-02T06:27:58.287Z",
+      "lastRegisteredAt": "2027-01-02T06:27:58.287Z",
+      "registeredBy": [
+        {
+          "name": "きりかぶ",
+          "id": "usr_4fc7525d-2239-4eef-a0ce-fe0aeb2108e1",
+          "at": "2027-01-02T06:27:58.287Z"
+        }
+      ]
     }
   ]
 }
