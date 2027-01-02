@@ -799,6 +799,20 @@
           "at": "2027-01-02T06:05:07.607Z"
         }
       ]
+    },
+    {
+      "shopUrl": "https://extension.booth.pm/",
+      "shopName": "",
+      "thumbnailUrl": "",
+      "firstRegisteredAt": "2027-01-02T06:05:19.746Z",
+      "lastRegisteredAt": "2027-01-02T06:05:19.746Z",
+      "registeredBy": [
+        {
+          "name": "きりかぶ",
+          "id": "usr_4fc7525d-2239-4eef-a0ce-fe0aeb2108e1",
+          "at": "2027-01-02T06:05:19.746Z"
+        }
+      ]
     }
   ]
 }
