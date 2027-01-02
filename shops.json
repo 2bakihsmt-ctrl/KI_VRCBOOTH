@@ -477,6 +477,20 @@
           "at": "2027-01-01T22:23:40.134Z"
         }
       ]
+    },
+    {
+      "shopUrl": "https://flunker3tmz.booth.pm/",
+      "shopName": "",
+      "thumbnailUrl": "",
+      "firstRegisteredAt": "2027-01-02T03:23:14.798Z",
+      "lastRegisteredAt": "2027-01-02T03:23:14.798Z",
+      "registeredBy": [
+        {
+          "name": "きりかぶ",
+          "id": "usr_4fc7525d-2239-4eef-a0ce-fe0aeb2108e1",
+          "at": "2027-01-02T03:23:14.798Z"
+        }
+      ]
     }
   ]
 }
